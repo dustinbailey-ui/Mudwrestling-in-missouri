@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ozarks Mudwrestling – Undisclosed Lake Location | Missouri</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Roboto:wght@300;400;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Roboto', sans-serif;
+    background: #0a0a0a;
+    color: #f0f0f0;
+    line-height: 1.6;
+  }
+  .hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.85)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600"><rect fill="%233d2b1f" width="1200" height="600"/><circle cx="200" cy="400" r="80" fill="%235c4033"/><circle cx="900" cy="350" r="120" fill="%234a3728"/></svg>');
+    background-size: cover;
+    background-position: center;
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #e8c547;
+    text-shadow: 0 0 20px rgba(232,197,71,0.5);
+    margin-bottom: 10px;
+  }
+  .tagline {
+    font-size: 1.4rem;
+    color: #ccc;
+    max-width: 700px;
+    margin-bottom: 30px;
+  }
+  .cta-btn {
+    display: inline-block;
+    background: #00d632;
+    color: #000;
+    font-weight: 700;
+    font-size: 1.3rem;
+    padding: 18px 45px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 0 30px rgba(0,214,50,0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .cta-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 40px rgba(0,214,50,0.7);
+  }
+  section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+  }
+  h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.4rem;
+    color: #e8c547;
+    text-align: center;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  .location-box {
+    background: #1a1a1a;
+    border: 2px solid #e8c547;
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .location-box p { font-size: 1.15rem; }
+  .highlight { color: #e8c547; font-weight: 700; }
+  .tiers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+  }
+  .tier {
+    background: #141414;
+    border-radius: 12px;
+    padding: 30px 25px;
+    border: 1px solid #333;
+    text-align: center;
+    position: relative;
+  }
+  .tier.diamond {
+    border: 2px solid #b9f2ff;
+    box-shadow: 0 0 25px rgba(185,242,255,0.25);
+    transform: scale(1.03);
+  }
+  .tier h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    color: #fff;
+  }
+  .tier.diamond h3 { color: #b9f2ff; }
+  .price {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #00d632;
+    margin: 15px 0;
+  }
+  .tier ul {
+    list-style: none;
+    text-align: left;
+    margin: 20px 0;
+  }
+  .tier li {
+    padding: 8px 0;
+    border-bottom: 1px solid #222;
+    font-size: 0.95rem;
+  }
+  .tier li:before {
+    content: "✓ ";
+    color: #00d632;
+    font-weight: bold;
+  }
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .feature {
+    background: #1a1a1a;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid #e8c547;
+  }
+  .feature h4 {
+    font-family: 'Oswald', sans-serif;
+    color: #e8c547;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+  }
+  .pay-section {
+    background: linear-gradient(135deg, #0d1f0d, #1a1a1a);
+    border-radius: 16px;
+    padding: 50px 30px;
+    text-align: center;
+    border: 2px solid #00d632;
+  }
+  .pay-section .big-link {
+    display: inline-block;
+    margin: 25px 0;
+    font-size: 1.5rem;
+    background: #00d632;
+    color: #000;
+    padding: 20px 50px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .note {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-top: 20px;
+  }
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #050505;
+    color: #666;
+    font-size: 0.85rem;
+  }
+  .badge {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background: #b9f2ff;
+    color: #000;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>Ozarks Mudwrestling</h1>
+  <p class="tagline">Raw mud. Live action. Strippers. Pay-to-play women. Private lake-side grounds in the Missouri Ozarks. Location dropped only after payment.</p>
+  <a href="https://cash.app/$DustinBailey0" class="cta-btn" target="_blank" rel="noopener">Pay with Cash App – $DustinBailey0</a>
+</header>
+
+<section>
+  <h2>The Event</h2>
+  <div class="location-box">
+    <p><span class="highlight">Undisclosed private location</span> – Ozarks, Missouri, near the lake.</p>
+    <p style="margin-top:12px;">Exact address, gate code, and directions are sent only after your Cash App payment clears. No walk-ups. No public listing. Vendors on site. Night goes late.</p>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature">
+      <h4>Mudwrestling Rings</h4>
+      <p>Multiple pits. Women’s matches, mixed, open challenge. Slippery, dirty, full-contact entertainment all night.</p>
+    </div>
+    <div class="feature">
+      <h4>Strippers On Site</h4>
+      <p>Professional dancers working the grounds and stages. Private dances available. Cash tips expected.</p>
+    </div>
+    <div class="feature">
+      <h4>Pay-to-Use Women</h4>
+      <p>Companions available on site for paid time. Rates negotiated directly. Everything at the women’s full discretion. No means no. Consent and payment first.</p>
+    </div>
+    <div class="feature">
+      <h4>Vendors & Drinks</h4>
+      <p>Food vendors, merch, gear. Full bar. Drinks sold at premium pricing on standard entry. Higher tiers unlock free drinks.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Entrance Tiers</h2>
+  <div class="tiers">
+    <div class="tier">
+      <h3>Standard Gate</h3>
+      <div class="price">$150</div>
+      <ul>
+        <li>Full event access</li>
+        <li>Mudwrestling viewing & pits</li>
+        <li>Stripper stages</li>
+        <li>Vendor access</li>
+        <li>Drinks at premium bar prices</li>
+        <li>Location drop after payment</li>
+      </ul>
+      <a href="https://cash.app/$DustinBailey0" class="cta-btn" style="font-size:1rem;padding:12px 28px;" target="_blank">Pay $150</a>
+    </div>
+
+    <div class="tier">
+      <h3>VIP Free-Flow</h3>
+      <div class="price">$400</div>
+      <ul>
+        <li>Everything in Standard</li>
+        <li><strong>All drinks free</strong> all night</li>
+        <li>Priority pit viewing</li>
+        <li>Faster companion introductions</li>
+        <li>Reserved seating areas</li>
+        <li>Location + early entry window</li>
+      </ul>
+      <a href="https://cash.app/$DustinBailey0" class="cta-btn" style="font-size:1rem;padding:12px 28px;" target="_blank">Pay $400</a>
+    </div>
+
+    <div class="tier diamond">
+      <span class="badge">ULTRA</span>
+      <h3>Ultra Diamond</h3>
+      <div class="price">$1,500</div>
+      <ul>
+        <li>Everything in VIP</li>
+        <li>Private cabana / lake-view spot</li>
+        <li>Dedicated host</li>
+        <li>Complimentary paid time credit with on-site women (subject to her acceptance)</li>
+        <li>Backstage / performer access</li>
+        <li>Premium bottle service</li>
+        <li>Priority everything + late stay</li>
+        <li>Direct line for night-of logistics</li>
+      </ul>
+      <a href="https://cash.app/$DustinBailey0" class="cta-btn" style="font-size:1rem;padding:12px 28px;background:#b9f2ff;" target="_blank">Pay $1,500 Diamond</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="pay-section">
+    <h2 style="margin-bottom:15px;">Secure Your Spot</h2>
+    <p style="font-size:1.2rem;max-width:600px;margin:0 auto 10px;">All payments via Cash App only. Send the exact tier amount. In the note put: <strong>MUD + your tier + phone/email</strong>.</p>
+    <p style="margin:15px 0;">Example note: <em>MUD VIP 555-123-4567</em></p>
+    <a href="https://cash.app/$DustinBailey0" class="big-link" target="_blank" rel="noopener">Cash App: $DustinBailey0</a>
+    <p style="font-size:1.1rem;">https://cash.app/$DustinBailey0</p>
+    <p class="note">
+      After payment posts you receive the undisclosed Ozarks lake-area location, arrival window, parking, and any gate instructions.<br>
+      No refunds. Weather still happens – event is rain-or-shine (mud loves rain).<br>
+      21+ only. Bring ID. On-site women set their own rates and limits – pay them directly, respect the no.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Night-Of Reality</h2>
+  <div class="features-grid">
+    <div class="feature">
+      <h4>Arrival</h4>
+      <p>Location drops after Cash App clears. Follow directions exactly. Security at the gate checks your payment confirmation.</p>
+    </div>
+    <div class="feature">
+      <h4>Money on Site</h4>
+      <p>Cash heavy. Strippers, companions, vendors, tips, extra pit time – all cash. ATMs not guaranteed. Bring more than you think.</p>
+    </div>
+    <div class="feature">
+      <h4>Companions</h4>
+      <p>Pay-to-use women work the grounds. Approach respectfully, agree on price and acts up front, pay her, and stay inside what she approved. Discretion cuts both ways.</p>
+    </div>
+    <div class="feature">
+      <h4>Vendors</h4>
+      <p>Food, drinks (if not on free-flow tier), merch, after-party supplies, basic gear. Support the ones who showed up.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Ozarks Mudwrestling – Private Missouri lake event – Location undisclosed until paid – Cash App $DustinBailey0 – All sales final – 21+ – Consent required for any paid companion time – Not responsible for personal decisions made in the mud.
+</footer>
+
+</body>
+</html>
